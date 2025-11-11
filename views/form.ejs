@@ -1,0 +1,15 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Add Student</title></head><body>
+  <h1>Add Student</h1>
+  <form action="<%= action %>" method="post">
+    <label>Full Name: <input name="name" required></label><br/>
+    <label>Email: <input name="email" type="email"></label><br/>
+    <label>Contact Number: <input name="contactNumber" type="text"></label><br/>
+    <label>Course: <select name="course"><option>HTML</option><option>CSS</option><option>JS</option><option>React</option><option>Node</option></select></label><br/>
+    <label>Batch Code: <input name="batchCode"></label><br/>
+    <label>Joining Date: <input name="joiningDate" type="date"></label><br/>
+    <label>Remarks: <textarea name="remarks"></textarea></label><br/>
+    <button type="submit"><%= buttonText %></button>
+  </form>
+  <a href="/">Back</a>
+</body></html>

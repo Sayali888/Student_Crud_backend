@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Students</title><link rel="stylesheet" href="/styles.css"></head>
+<body>
+  <h1>All Students</h1>
+  <a href="/add">Add Student</a>
+  <table border="1">
+    <thead><tr><th>Name</th><th>Email</th><th>Contact</th><th>Course</th><th>Batch</th><th>Actions</th></tr></thead>
+    <tbody>
+      <% students.forEach(s => { %>
+        <tr>
+          <td><%= s.name %></td>
+          <td><%= s.email %></td>
+          <td><%= s.contactNumber %></td>
+          <td><%= s.course %></td>
+          <td><%= s.batchCode %></td>
+          <td>
+            <a href="/edit/<%= s._id %>">Edit</a> |
+            <a href="/delete/<%= s._id %>" onclick="return confirm('Delete?')">Delete</a>
+          </td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</body>
+</html>

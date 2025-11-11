@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Edit Student</title></head><body>
+  <h1>Edit Student</h1>
+  <form action="/update/<%= student._id %>" method="post">
+    <label>Full Name: <input name="name" value="<%= student.name %>" required></label><br/>
+    <label>Email: <input name="email" type="email" value="<%= student.email %>"></label><br/>
+    <label>Contact Number: <input name="contactNumber" value="<%= student.contactNumber %>"></label><br/>
+    <label>Course: <select name="course">
+      <option <%= student.course === 'HTML' ? 'selected' : ''%>>HTML</option>
+      <option <%= student.course === 'CSS' ? 'selected' : ''%>>CSS</option>
+      <option <%= student.course === 'JS' ? 'selected' : ''%>>JS</option>
+      <option <%= student.course === 'React' ? 'selected' : ''%>>React</option>
+      <option <%= student.course === 'Node' ? 'selected' : ''%>>Node</option>
+    </select></label><br/>
+    <label>Batch Code: <input name="batchCode" value="<%= student.batchCode %>"></label><br/>
+    <label>Joining Date: <input name="joiningDate" type="date" value="<%= student.joiningDate %>"></label><br/>
+    <label>Remarks: <textarea name="remarks"><%= student.remarks %></textarea></label><br/>
+    <button type="submit">Update</button>
+  </form>
+  <a href="/">Back</a>
+</body></html>
